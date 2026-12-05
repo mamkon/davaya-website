@@ -559,3 +559,27 @@ textarea:focus {
     flex-direction: column;
   }
 }
+
+/* Featured portfolio: one compact row */
+.featured-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.2rem; }
+.feature-card { background:var(--white); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; display:flex; flex-direction:column; }
+.feature-thumb { display:block; aspect-ratio:1200/627; background:var(--offwhite); overflow:hidden; border-bottom:1px solid var(--border); }
+.feature-thumb img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s; }
+.feature-thumb:hover img { transform:scale(1.03); }
+.feature-body { padding:1.1rem 1.2rem 1.2rem; display:flex; flex-direction:column; flex:1; }
+.feature-body h3 { margin:0 0 .5rem; font-size:1.1rem; line-height:1.3; }
+.feature-body p { margin:0 0 .6rem; font-size:.95rem; }
+.feature-body .tools { font-size:.85rem; }
+.feature-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem 1rem; margin-top:auto; padding-top:.4rem; }
+.btn-sm { min-height:38px; padding:.5rem 1rem; font-size:.9rem; }
+.btn-outline { border-color:var(--navy); color:var(--navy); background:transparent; }
+.btn-outline:hover { background:var(--navy); color:var(--white); }
+.more-work { margin-top:1.6rem; padding:1.1rem 1.3rem; border:1px solid var(--border); border-radius:var(--radius); background:var(--offwhite); display:flex; flex-wrap:wrap; align-items:center; gap:.8rem 1.2rem; }
+.more-work h3 { margin:0; font-size:1rem; }
+.more-work ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.6rem; flex:1; }
+.more-item { border:1px solid var(--border); background:var(--white); border-radius:12px; padding:.5rem .8rem; cursor:pointer; text-align:left; font:inherit; color:var(--text); display:flex; flex-direction:column; }
+.more-item:hover { border-color:var(--gold); }
+.more-title { font-weight:700; font-size:.88rem; }
+.more-type { font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+@media (max-width: 980px) { .featured-grid { grid-template-columns:1fr 1fr; } }
+@media (max-width: 760px) { .featured-grid { grid-template-columns:1fr; } .more-work { display:block; } .more-work ul { margin:.7rem 0 1rem; } }
