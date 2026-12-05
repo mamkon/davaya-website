@@ -232,119 +232,87 @@
         <div class="section-heading reveal">
           <p class="eyebrow">Portfolio</p>
           <h2>Selected Analytical Work</h2>
-       <p>Selected projects showcasing applied work across business intelligence, data analytics, predictive analytics, machine learning, and research.</p>
+          <p>Sample engagements built on public data, showing how Davaya turns analysis into decisions for health, public-sector and financial-services teams.</p>
         </div>
 
-        <div class="filters reveal" role="group" aria-label="Portfolio filters">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="bi">Business Intelligence</button>
-          <button class="filter-btn" data-filter="analytics">Data Analytics</button>
-          <button class="filter-btn" data-filter="predictive">Predictive Analytics</button>
-          <button class="filter-btn" data-filter="ai">AI & Machine Learning</button>
-          <button class="filter-btn" data-filter="research">Research</button>
+        <div class="featured-grid">
+          <article class="feature-card reveal">
+            <a class="feature-thumb" href="https://mamkon.github.io/biopsy-triage/dashboard/" target="_blank" rel="noopener"><img src="images/biopsy-triage.jpg" alt="Preview of the Should We Fund It? Breast Biopsy Triage dashboard" loading="lazy" width="1200" height="627"></a>
+            <div class="feature-body">
+              <span class="project-type">Health &amp; nonprofit • Predictive analytics</span>
+              <h3>Should We Fund It? Breast Biopsy Triage</h3>
+              <p>A model that moves likely cancers to the front of the biopsy queue: 63 of 64 cancers reached the priority list.</p>
+              <p class="tools">Python • SQL • Power BI • DAX</p>
+              <div class="feature-actions">
+                <a class="btn btn-primary btn-sm" href="https://mamkon.github.io/biopsy-triage/dashboard/" target="_blank" rel="noopener">View Dashboard</a>
+                <button class="text-link project-open" data-title="Should We Fund It? Breast Biopsy Triage" data-type="Health &amp; nonprofit • Predictive analytics" data-tools="Python • SQL • Power BI • DAX" data-challenge="A health foundation must decide whether to fund a model that reorders biopsy queues so likely cancers are read first where pathologists are short." data-approach="Compared logistic regression and k-NN on public biopsy data, tuned the decision threshold for cancer recall, modelled the queue impact, and set governance conditions for a pilot." data-outcome="At the chosen threshold, 63 of 64 cancers in the test set reached the priority queue (98.4% sensitivity), framed as a fund-with-conditions decision.">Details</button>
+                <a class="text-link" href="https://mamkon.github.io/biopsy-triage/" target="_blank" rel="noopener">Case study ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="feature-card reveal">
+            <a class="feature-thumb" href="https://mamkon.github.io/wildfire-triage/dashboard/" target="_blank" rel="noopener"><img src="images/wildfire-triage.jpg" alt="Preview of the Which Wildfires Need Attention First? dashboard" loading="lazy" width="1200" height="627"></a>
+            <div class="feature-body">
+              <span class="project-type">Public sector • Decision support</span>
+              <h3>Which Wildfires Need Attention First?</h3>
+              <p>A triage rule tested on years it never saw: it flagged 74% of fires that became large while sending 28% of records for review.</p>
+              <p class="tools">Python • SQLite • Power BI</p>
+              <div class="feature-actions">
+                <a class="btn btn-primary btn-sm" href="https://mamkon.github.io/wildfire-triage/dashboard/" target="_blank" rel="noopener">View Dashboard</a>
+                <button class="text-link project-open" data-title="Which Wildfires Need Attention First?" data-type="Public sector • Decision support" data-tools="Python • SQLite • Power BI" data-challenge="Wildfire agencies need to know which new fires are most likely to grow, so scarce crews and aircraft go where they matter most." data-approach="Combined 168,276 Canadian fire records (2000-2025) from 12 reporting agencies, built a simple triage rule, and tested it on later years held back from development." data-outcome="On unseen years the rule flagged 74% of fires that became large while sending only 28% of records for review, with the threshold trade-off shown for decision-makers to choose.">Details</button>
+                <a class="text-link" href="https://mamkon.github.io/wildfire-triage/" target="_blank" rel="noopener">Case study ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="feature-card reveal">
+            <a class="feature-thumb" href="https://mamkon.github.io/card-offer-clarity/dashboard/" target="_blank" rel="noopener"><img src="images/card-offer-clarity.jpg" alt="Preview of the Do Our Credit Card Offers Confuse Customers? dashboard" loading="lazy" width="1200" height="627"></a>
+            <div class="feature-body">
+              <span class="project-type">Financial services • KPI reporting &amp; A/B testing</span>
+              <h3>Do Our Credit Card Offers Confuse Customers?</h3>
+              <p>A short recap video lifted correct credit card choices from 42.5% to 65.0%, and helped every customer group.</p>
+              <p class="tools">SAS • Python • Power BI • DAX</p>
+              <div class="feature-actions">
+                <a class="btn btn-primary btn-sm" href="https://mamkon.github.io/card-offer-clarity/dashboard/" target="_blank" rel="noopener">View Dashboard</a>
+                <button class="text-link project-open" data-title="Do Our Credit Card Offers Confuse Customers?" data-type="Financial services • KPI reporting &amp; A/B testing" data-tools="SAS • Python • Power BI • DAX" data-challenge="A credit card team needs to know why customers pick the wrong card and whether an explainer video is worth funding." data-approach="Analysed a 1,603-person randomized experiment in SAS, verified every figure in Python, tested which customer groups the video helps, corrected four errors in an earlier report, and built a seven-page Power BI report." data-outcome="The recap video lifted correct choices from 42.5% to 65.0%, with no group gaining significantly more; leaders are asked to approve a 90-day pilot with clear targets and a stop rule.">Details</button>
+                <a class="text-link" href="https://mamkon.github.io/card-offer-clarity/" target="_blank" rel="noopener">Case study ↗</a>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <div class="portfolio-grid">
-          <article class="project-card reveal" data-category="bi analytics">
-            <span class="project-type">CASE STUDY</span>
-           <h3>Executive Performance Dashboard</h3>
-
-<p>
-  Executive dashboard case study focused on transforming business questions into clear KPIs, interactive reporting, and decision-support insights.
-</p>
-
-<p class="tools">
-  Power BI • DAX • Power Query
-</p>
-
-<button class="text-link project-open"
-  data-title="Executive Performance Dashboard"
-  data-type="CASE STUDY"
-  data-tools="Power BI • DAX • Power Query"
-  data-challenge="Business leaders need a clear way to monitor performance across multiple KPIs without relying on fragmented or overly detailed reports."
-  data-approach="Designed an executive dashboard concept using KPI definition, data modelling, DAX, Power Query, and interactive visualization to organize performance information around key business questions."
-  data-outcome="The case study demonstrates how an executive reporting solution can consolidate key performance measures into a clearer, more accessible decision-support view.">
-  View Project
-</button>
-
-</article>
-
-          <article class="project-card reveal" data-category="predictive ai research">
-  <span class="project-type">GRADUATE CAPSTONE • HEALTH ANALYTICS</span>
-
-  <h3>Chronic Disease Burden & Healthcare Access Equity in Ontario</h3>
-
-  <p>
-    Analyzed chronic disease patterns across Ontario and developed predictive
-    models to examine regional disease burden and healthcare access.
-  </p>
-
-  <p class="tools">
-    Python • Predictive Analytics • Regression • Machine Learning • Statistical Analysis
-  </p>
-
-  <button class="text-link project-open"
-    data-title="Chronic Disease Burden & Healthcare Access Equity in Ontario"
-    data-type="GRADUATE CAPSTONE • HEALTH ANALYTICS"
-    data-tools="Python • Predictive Analytics • Regression • Machine Learning • Statistical Analysis"
-    data-challenge="Identify regional chronic disease burden, predict age-standardized chronic disease rates, and explore whether higher-burden Ontario regions also experience longer healthcare wait times."
-    data-approach="Integrated Public Health Ontario and CIHI data, created a geographic crosswalk, performed statistical analysis, and compared Linear Regression, Random Forest, and Gradient Boosting using chronological validation."
-    data-outcome="Linear Regression achieved the strongest overall predictive performance with a test R² of 0.974. The healthcare access analysis also identified a strong positive association between chronic disease burden and extreme surgical wait times across the six Ontario regions studied.">
-    View Project
-  </button>
-</article>
-
-<article class="project-card reveal" data-category="analytics predictive bi">
-  <span class="project-type">PROJECT • RETAIL ANALYTICS</span>
-
-  <h3>Retail Sales, Profit & Demand Analytics</h3>
-
-  <p>
-    Analyzed retail sales, profitability, demand, discounting, and shipping data using Power BI and Python to identify performance patterns and develop predictive decision-support models.
-  </p>
-
-  <p class="tools">
-    Power BI • Python • Pandas • Scikit-learn • Predictive Analytics • Data Visualization
-  </p>
-
-  <button class="text-link project-open"
-    data-title="Retail Sales, Profit & Demand Analytics"
-    data-type="PROJECT • RETAIL ANALYTICS"
-    data-tools="Power BI • Python • Pandas • Scikit-learn • Predictive Analytics • Data Visualization"
-    data-challenge="Retail decision-makers need visibility into sales, profitability, product demand, discounting, and logistics performance so they can identify patterns and areas requiring attention."
-    data-approach="Analyzed retail transaction data across customer, product, geographic, sales, discount, profit, and shipping variables. Built Power BI reporting and used Python for exploratory analysis, feature engineering, regression modelling, demand prediction, and logistics analysis."
-    data-outcome="The project produced an integrated analytical view of retail performance and demonstrated predictive approaches for profit, demand, and shipping behaviour while emphasizing careful model validation and responsible interpretation of results.">
-    View Project
-  </button>
-</article>
-
-	</article>
-
-<article class="project-card reveal" data-category="analytics bi research">
- <span class="project-type">CONSULTING PROJECT • DIGITAL ANALYTICS</span>
-  <h3>Lead Generation Strategy & Performance Analytics</h3>
-
-  <p>
-    Developed a data-informed organic lead-generation and performance framework for a digital marketing business targeting SaaS companies and law firms.
-  </p>
-
-  <p class="tools">
-    GA4 • KPI Analysis • Market Research • Funnel Analysis • Performance Reporting
-  </p>
-
-  <button class="text-link project-open"
+        <div class="more-work reveal">
+          <h3>More work</h3>
+          <ul>
+          <li><button class="more-item project-open"
     data-title="Lead Generation Strategy & Performance Analytics"
  data-type="CONSULTING PROJECT • DIGITAL ANALYTICS"
     data-tools="GA4 • KPI Analysis • Market Research • Funnel Analysis • Performance Reporting"
     data-challenge="The business needed a clearer strategy for identifying high-value target markets, generating qualified organic leads, and monitoring marketing performance."
     data-approach="Conducted market and competitor research, developed target customer profiles, defined organic marketing KPIs and reporting requirements, evaluated funnel opportunities, and created a phased lead-generation and performance-monitoring roadmap."
-    data-outcome="Delivered an actionable consulting framework covering target-market prioritization, KPI tracking, organic lead-generation strategy, funnel optimization, campaign monitoring, and recommendations for continuous improvement and scaling.">
-    View Project
-  </button>
-</article>
-
-        </div>
-      </div>
+    data-outcome="Delivered an actionable consulting framework covering target-market prioritization, KPI tracking, organic lead-generation strategy, funnel optimization, campaign monitoring, and recommendations for continuous improvement and scaling."><span class="more-title">Lead Generation Strategy & Performance Analytics</span><span class="more-type">CONSULTING PROJECT • DIGITAL ANALYTICS</span></button></li>
+          <li><button class="more-item project-open"
+    data-title="Chronic Disease Burden & Healthcare Access Equity in Ontario"
+    data-type="GRADUATE CAPSTONE • HEALTH ANALYTICS"
+    data-tools="Python • Predictive Analytics • Regression • Machine Learning • Statistical Analysis"
+    data-challenge="Identify regional chronic disease burden, predict age-standardized chronic disease rates, and explore whether higher-burden Ontario regions also experience longer healthcare wait times."
+    data-approach="Integrated Public Health Ontario and CIHI data, created a geographic crosswalk, performed statistical analysis, and compared Linear Regression, Random Forest, and Gradient Boosting using chronological validation."
+    data-outcome="Linear Regression achieved the strongest overall predictive performance with a test R² of 0.974. The healthcare access analysis also identified a strong positive association between chronic disease burden and extreme surgical wait times across the six Ontario regions studied."><span class="more-title">Chronic Disease Burden & Healthcare Access Equity in Ontario</span><span class="more-type">GRADUATE CAPSTONE • HEALTH ANALYTICS</span></button></li>
+          <li><button class="more-item project-open"
+  data-title="Executive Performance Dashboard"
+  data-type="CASE STUDY"
+  data-tools="Power BI • DAX • Power Query"
+  data-challenge="Business leaders need a clear way to monitor performance across multiple KPIs without relying on fragmented or overly detailed reports."
+  data-approach="Designed an executive dashboard concept using KPI definition, data modelling, DAX, Power Query, and interactive visualization to organize performance information around key business questions."
+  data-outcome="The case study demonstrates how an executive reporting solution can consolidate key performance measures into a clearer, more accessible decision-support view."><span class="more-title">Executive Performance Dashboard</span><span class="more-type">CASE STUDY</span></button></li>
+          <li><button class="more-item project-open"
+    data-title="Retail Sales, Profit & Demand Analytics"
+    data-type="PROJECT • RETAIL ANALYTICS"
+    data-tools="Power BI • Python • Pandas • Scikit-learn • Predictive Analytics • Data Visualization"
+    data-challenge="Retail decision-makers need visibility into sales, profitability, product demand, discounting, and logistics performance so they can identify patterns and areas requiring attention."
+    data-approach="Analyzed retail transaction data across customer, product, geographic, sales, discount, profit, and shipping variables. Built Power BI reporting and used Python for exploratory analysis, feature engineering, regression modelling, demand prediction, and logistics analysis."
+    data-outcome="The project produced an integrated analytical view of retail performance and demonstrated predictive approaches for profit, demand, and shipping behaviour while emphasizing careful model validation and responsible interpretation of results."><span class="more-title">Retail Sales, Profit & Demand Analytics</span><span class="more-type">PROJECT • RETAIL ANALYTICS</span></button></li>
+          </ul>
+          <a class="btn btn-outline btn-sm" href="https://mamkon.github.io/" target="_blank" rel="noopener">See all work ↗</a>
         </div>
       </div>
     </section>
